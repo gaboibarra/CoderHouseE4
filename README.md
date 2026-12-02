@@ -125,20 +125,30 @@ Abrí la carpeta del repositorio en VS Code:
 ```powershell
 
 py -3.12 -m venv .venv
+```
+<img width="886" height="67" alt="image" src="https://github.com/user-attachments/assets/d4a86c63-4105-4ae7-93fc-af1afdf0d53c" />
 
+```powershell
 .\\.venv\Scripts\Activate.ps1
+```
+<img width="886" height="65" alt="image" src="https://github.com/user-attachments/assets/8b726f61-540f-42d5-838b-42e85806b767" />
 
+```powershell
 python -m pip install -r requirements.txt
+```
+<img width="886" height="192" alt="image" src="https://github.com/user-attachments/assets/e4155707-f1b8-47af-82a0-3684487ee33a" />
 
+```powershell
 python --version
+
+<img width="886" height="64" alt="image" src="https://github.com/user-attachments/assets/41ec8781-16d6-4388-b72f-45f32b76d082" />
 
 ```
 
-Se comprobó la instalación y la ejecución sobre **Python 3.12.10**.
 
 ![Instalación de dependencias](docs/capturas/01_dependencias.png)
 
-![Versión de Python](docs/capturas/02_python_version.png)
+
 
 Creá el archivo privado de variables:
 
