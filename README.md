@@ -279,17 +279,11 @@ La evaluación se ejecutó con **5 preguntas** del `golden_set.json` y `top_k=5`
 
 Salida final observada:
 
-```text
-
-\=== REPORTE GLOBAL ===
-
-Preguntas: 5
-
-Precision@5 promedio: 0.440
-
-Recall@5 promedio: 1.000
-
-```
+| Reporte Global | Valor |
+|---|---:|
+| Preguntas | 5 |
+| Precision@5 promedio | 0.440 |
+| Recall@5 promedio | 1.000 |
 
 ![Evaluación real de Precision y Recall](docs/capturas/06_evaluacion.png)
 
