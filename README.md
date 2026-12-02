@@ -194,6 +194,7 @@ Para conseguir `PINECONE_API_KEY`, ingresá a la consola oficial de Pinecone. El
 python ingest.py
 
 ```
+<img width="886" height="125" alt="image" src="https://github.com/user-attachments/assets/f697935c-888d-479f-babc-c744d0285b3e" />
 
 El script:
 
@@ -214,6 +215,8 @@ Repetí para probar la persistencia:
 python ingest.py
 
 ```
+<img width="886" height="99" alt="image" src="https://github.com/user-attachments/assets/eb6302e7-9bbe-4919-be81-78f70640ec95" />
+
 
 **Resultado de la primera ejecución:** se procesaron **8 documentos**, se generaron **11 fragmentos** y se creó/validó el índice `coderhouse-e4-rag` de **1536 dimensiones**, con la inserción de los vectores en el namespace `curso-e4`.
 
