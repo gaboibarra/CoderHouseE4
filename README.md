@@ -93,33 +93,19 @@ Los pesos de RRF no obligan a que tres resultados sean de Pinecone y dos de BM25
 ## Archivos
 
 | Archivo | Propósito |
-
 |---|---|
-
 | `pinecone_setup.py` | Verifica y, si falta, crea un índice Serverless con dimensión 1536 y métrica cosine |
-
 | `corpus.py` | Lee Markdown y produce chunks con IDs estables y metadatos |
-
 | `ingest.py` | Genera embeddings y escribe vectores + texto en Pinecone; evita reindexaciones innecesarias |
-
-| `retriever.py` | `RAGSystem` con `EnsembleRetriever` (BM25 + Pinecone), top-5 |
-
+| `retriever.py` | RAGSystem con EnsembleRetriever (BM25 + Pinecone), top-5 |
 | `metrics.py` | Cálculo de Precision@k, Recall@k y medias macro |
-
 | `evaluate.py` | Ejecuta cinco preguntas, muestra resultados y guarda un JSON local |
-
 | `golden_set.json` | Preguntas y fuentes relevantes esperadas |
-
 | `rag.py` | Generación asíncrona basada en contexto con Pydantic |
-
 | `main.py` | CLI para recuperar fragmentos o generar una respuesta |
-
 | `settings.py` | Configuración única y validación de credenciales |
-
 | `schemas.py` | Esquema Pydantic de salida |
-
 | `data/` | Ocho documentos Markdown de ejemplo sobre sistemas de pagos |
-
 | `tests/` | Pruebas unitarias sin consumo de API |
 
 ## Requisitos
