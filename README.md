@@ -290,34 +290,6 @@ Salida final observada:
 
 El script también guarda el detalle local en `results/evaluacion.json` (excluido de Git). Este benchmark es pequeño, por lo que los valores no permiten afirmar un desempeño general ni demuestran la calidad factual de respuestas generadas por un LLM.
 
-## Generación RAG opcional (End-to-End)
-
-```powershell
-
-python main.py --provider openai --question "¿Cómo proteger las claves API?"
-
-python main.py --provider anthropic --question "¿Cómo proteger las claves API?"
-
-```
-
-`rag.py` arma el contexto a partir del top-5, instruye al LLM a contestar solo con esos fragmentos y a decir **«No lo sé»** si no se encuentra la respuesta. `PydanticOutputParser` transforma el resultado a `RAGResponse(respuesta, referencias)`; se revisa que las fuentes citadas existan entre los fragmentos recuperados. Este control detecta referencias inexistentes, **pero no garantiza** que la interpretación del texto sea correcta.
-
-Pregunta trampa sugerida:
-
-```powershell
-
-python main.py --provider openai --question "¿Cuál es el salario del CEO de esta empresa?"
-
-```
-
-Salida **esperada**, que debe comprobarse con una ejecución real:
-
-```json
-
-{"respuesta":"No lo sé","referencias":[]}
-
-```
-
 ## Tests
 
 ```powershell
@@ -326,9 +298,9 @@ python -m pytest -v
 
 ```
 
-**Resultado real:** `13 passed in 0.53s`, ejecutado con **Python 3.12.10**.
+<img width="886" height="273" alt="image" src="https://github.com/user-attachments/assets/ccb355b7-3555-45c7-be8f-51a82e84cde8" />
 
-![Pruebas automatizadas aprobadas](docs/capturas/07_pytest.png)
+**Resultado real:** `13 passed in 0.53s`, ejecutado con **Python 3.12.10**.
 
 Los tests verifican el corpus y chunking, las funciones de evaluación y los esquemas Pydantic. No requieren claves API para generar respuestas ni llamadas al índice de Pinecone; no reemplazan la prueba de integración realizada con `ingest.py`, `main.py --retrieve-only` y `evaluate.py`.
 
