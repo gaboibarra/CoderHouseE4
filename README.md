@@ -140,14 +140,8 @@ python -m pip install -r requirements.txt
 
 ```powershell
 python --version
-
-<img width="886" height="64" alt="image" src="https://github.com/user-attachments/assets/41ec8781-16d6-4388-b72f-45f32b76d082" />
-
 ```
-
-
-![Instalación de dependencias](docs/capturas/01_dependencias.png)
-
+<img width="886" height="64" alt="image" src="https://github.com/user-attachments/assets/41ec8781-16d6-4388-b72f-45f32b76d082" />
 
 
 Creá el archivo privado de variables:
@@ -155,8 +149,9 @@ Creá el archivo privado de variables:
 ```powershell
 
 Copy-Item .env.example .env
-
 ```
+<img width="886" height="82" alt="image" src="https://github.com/user-attachments/assets/6057fd90-4393-4ee3-b710-2ce5a67120b0" />
+
 
 Completalo con tus propias claves y valores (sin subirlo a Git):
 
