@@ -272,14 +272,10 @@ De esta forma, los cinco lugares recuperados cuentan para la precisión aunque h
 La evaluación se ejecutó con **5 preguntas** del `golden_set.json` y `top_k=5`.
 
 | Métrica | Valor |
-
 |---|---:|
-
-| Preguntas evaluadas | **5** |
-
-| Precision@5 promedio (macro) | **0.440 (44%)** |
-
-| Recall@5 promedio (macro) | **1.000 (100%)** |
+| Preguntas evaluadas | 5 |
+| Precision@5 promedio (macro) | 0.440 (44%) |
+| Recall@5 promedio (macro) | 1.000 (100%) |
 
 Salida final observada:
 
