@@ -285,7 +285,6 @@ Salida final observada:
 | Precision@5 promedio | 0.440 |
 | Recall@5 promedio | 1.000 |
 
-![Evaluación real de Precision y Recall](docs/capturas/06_evaluacion.png)
 
 **Interpretación:** en estas cinco preguntas se encontraron todas las fuentes relevantes etiquetadas en el Golden Set dentro de los cinco resultados, pero varios fragmentos recuperados no pertenecían a fuentes marcadas como relevantes. El valor de Precision@5 es una media sobre **fragmentos** y Recall@5 se calcula sobre **documentos relevantes distintos**, de acuerdo con las definiciones anteriores.
 
