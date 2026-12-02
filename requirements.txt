@@ -1,0 +1,14 @@
+# Python 3.12. langchain-pinecone 0.2.13 requiere pinecone >=6,<8.
+pinecone>=7.0,<8.0
+langchain-core>=0.3,<2
+langchain-classic>=1.0,<2
+langchain-community>=0.4,<1
+langchain-pinecone==0.2.13
+langchain-openai>=0.3,<2
+langchain-anthropic>=0.3,<2
+langchain-text-splitters>=0.3,<2
+rank-bm25>=0.2.2,<1
+pydantic>=2.7,<3
+python-dotenv>=1.0,<2
+tiktoken>=0.7,<1
+pytest>=8,<10

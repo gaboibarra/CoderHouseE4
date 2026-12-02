@@ -1,0 +1,22 @@
+[
+  {
+    "pregunta": "¿Cómo se almacenan las claves API y qué se excluye de Git?",
+    "documentos_relevantes": ["01_secretos", "07_gobierno"]
+  },
+  {
+    "pregunta": "¿Cómo se resuelven los errores HTTP 429 y el rate limiting del gateway?",
+    "documentos_relevantes": ["02_rate_limiting", "06_observabilidad"]
+  },
+  {
+    "pregunta": "¿Qué hace el idempotency key para evitar pagos duplicados?",
+    "documentos_relevantes": ["03_idempotencia", "04_transacciones"]
+  },
+  {
+    "pregunta": "¿Cómo se maneja un deadlock en PostgreSQL durante una transacción de pagos?",
+    "documentos_relevantes": ["04_transacciones"]
+  },
+  {
+    "pregunta": "¿Cómo se invalidan claves de Redis sin servir respuestas obsoletas?",
+    "documentos_relevantes": ["05_redis", "06_observabilidad"]
+  }
+]
