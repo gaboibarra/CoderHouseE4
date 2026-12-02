@@ -220,11 +220,7 @@ python ingest.py
 
 **Resultado de la primera ejecución:** se procesaron **8 documentos**, se generaron **11 fragmentos** y se creó/validó el índice `coderhouse-e4-rag` de **1536 dimensiones**, con la inserción de los vectores en el namespace `curso-e4`.
 
-![Primera ingesta y creación del índice](docs/capturas/03_ingesta_pinecone.png)
-
 **Resultado de la segunda ejecución:** el script detectó que el índice ya estaba poblado y mostró que **no se recalcularon embeddings**.
-
-![Reutilización de Pinecone sin recalcular embeddings](docs/capturas/04_persistencia.png)
 
 Si modificaste archivos de `data/` o su configuración, el script requiere una reconstrucción explícita:
 
@@ -243,12 +239,13 @@ python ingest.py --force
 python main.py --retrieve-only --question "¿Qué significa HTTP 429 y cómo aplicar Retry-After?"
 
 ```
+<img width="886" height="194" alt="image" src="https://github.com/user-attachments/assets/e78bb527-8781-4d36-85d9-340381376cb3" />
+
 
 Esto muestra las cinco fuentes/chunks recuperados sin invocar el LLM. Se harán consultas de embeddings y Pinecone, por lo que pueden generar costos pequeños.
 
 **Resultado observado:** se recuperaron **5 fragmentos**. El primero correspondió a `02_rate_limiting`, apropiado para la consulta HTTP 429/Retry-After. Los otros resultados incluyeron idempotencia, observabilidad, transacciones y Redis.
 
-![Recuperación híbrida top-5](docs/capturas/05_recuperacion_hibrida.png)
 
 ## Evaluación con Golden Set
 
@@ -257,6 +254,8 @@ Esto muestra las cinco fuentes/chunks recuperados sin invocar el LLM. Se harán 
 python evaluate.py
 
 ```
+<img width="886" height="246" alt="image" src="https://github.com/user-attachments/assets/4dbedbd9-0fe3-4299-a3d1-9cda4a311aec" />
+
 
 El archivo `golden_set.json` contiene **cinco preguntas** y, para cada una, los IDs de **todos los documentos considerados relevantes**. `evaluate.py` recupera top-5 por consulta y calcula:
 
